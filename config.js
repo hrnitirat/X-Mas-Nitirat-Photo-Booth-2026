@@ -1,3 +1,2 @@
-// วางลิงก์ Web app ของ Apps Script ที่ลงท้ายด้วย /exec ระหว่างเครื่องหมาย ''
-// เว้นว่างไว้ก็ถ่ายและบันทึกภาพได้ แต่ QR และพิมพ์ A4 จะยังใช้ไม่ได้
-window.BOOTH_API = '';
+// ลิงก์ Web app ของ Apps Script (หลังบ้านสำหรับ QR และพิมพ์ A4)
+window.BOOTH_API = 'https://script.google.com/macros/s/AKfycbwjDNZmaoNNsTJJaYz5BjxyDwx5FFsrfuwXnFkNOAFuKi1cp9HRA8ZxAzMrIyatIumw/exec';
